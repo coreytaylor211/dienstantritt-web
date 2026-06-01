@@ -1,0 +1,47 @@
+# GitHub-Pages-Deploy-Workflow (Template) für die Landingpage.
+#
+# Vorgesehen für das ÖFFENTLICHE Repo `dienstantritt-web` (ADR-22).
+# Beim Umzug der Site dorthin diese Datei nach `.github/workflows/deploy-pages.yml`
+# verschieben und Pfad `path:` anpassen (Site liegt dann im Repo-Root oder in /landing).
+#
+# Owner-Abstimmung: devops-engineer / github-specialist.
+# Pages-Quelle in den Repo-Settings auf "GitHub Actions" stellen.
+
+name: Deploy Landingpage to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    # Falls die Site (vorerst) im Code-Repo unter web/landing liegt:
+    paths: ["web/landing/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4   # vor Aktivierung auf Commit-SHA pinnen (SEC-W9)
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # Im eigenen dienstantritt-web-Repo i. d. R. "." (Repo-Root).
+          # Solange die Site im Code-Repo liegt: "web/landing".
+          path: web/landing
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

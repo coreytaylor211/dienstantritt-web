@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PLATZHALTER: nach Domain-Festlegung absolute Sitemap-URL eintragen
+# Sitemap: https://dienstantritt.example/sitemap.xml

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Dienstantritt – Platzhalter-Markenzeichen (Richtung A "Wegmarke / Tag 1",
+  branding-assets.md §1). Neutrale Wegmarke/Pin mit Bernstein-Spitze + Startpunkt.
+  KEINE Hoheitszeichen (legal-notes §2.3, ADR-6). Finales Icon liefert technical-artist.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Dienstantritt Logo">
+  <rect width="128" height="128" rx="28" fill="#1F3A5F"/>
+  <!-- Pin-Kopf (weiß) -->
+  <path d="M64 26c-17 0-30 13-30 30 0 9 5 17 12 26l14 18c2 3 6 3 8 0l14-18c7-9 12-17 12-26 0-17-13-30-30-30z"
+        fill="#FFFFFF"/>
+  <!-- "1" als Negativform -->
+  <path d="M60 44h7v26h-6V51l-5 2-1-5z" fill="#1F3A5F"/>
+  <!-- Pin-Spitze in Bernstein -->
+  <path d="M50 82l14 18c2 3 6 3 8 0l14-18c-9 7-18 9-23 9s-14-2-23-9z" fill="#B5651D"/>
+  <!-- Startpunkt -->
+  <circle cx="64" cy="112" r="6" fill="#B5651D"/>
+</svg>

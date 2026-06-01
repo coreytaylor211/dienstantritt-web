@@ -1,0 +1,16 @@
+{
+  "_comment": "PLATZHALTER-Template fuer iOS Universal Links. Diese Datei MUSS ohne Dateiendung und mit Content-Type application/json ueber HTTPS am Root der Domain ausgeliefert werden. appID = <TeamID>.<BundleID>. TeamID/BundleID liefert flutter-engineer/aso-release-manager. Nur aktivieren, wenn Universal Links tatsaechlich genutzt werden; sonst Datei NICHT veroeffentlichen (Apple wertet 404 als 'keine App-Links').",
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["[APPLE_TEAM_ID].[IOS_BUNDLE_ID]"],
+        "components": [
+          { "/": "/datenschutz.html" },
+          { "/": "/impressum.html" },
+          { "/": "/support.html" },
+          { "/": "/datenloeschung.html" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "_comment": "PLATZHALTER-Template fuer Android App Links (Digital Asset Links). package_name = Android-Applikations-ID, sha256_cert_fingerprints = SHA-256 des App-Signaturzertifikats (Play App Signing -> Play Console -> App-Integritaet). Werte liefert flutter-engineer/devops/aso-release-manager. Nur veroeffentlichen, wenn Android App Links genutzt werden.",
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "[ANDROID_APPLICATION_ID]",
+      "sha256_cert_fingerprints": [
+        "[SHA256_FINGERPRINT_DES_SIGNATURZERTIFIKATS]"
+      ]
+    }
+  }
+]
