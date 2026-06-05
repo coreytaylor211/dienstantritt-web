@@ -114,6 +114,12 @@
             <td>GitHub, Inc. / Fastly (CDN)</td>
             <td>Berechtigtes Interesse an der technischen Auslieferung (Art. 6 Abs. 1 lit. f DSGVO)</td>
           </tr>
+          <tr>
+            <td>Fehler-Meldung: Inhalts-Lokator (Modul, Abschnitt, Inhalts-Fingerabdruck, Inhaltsversion), optionaler Freitext-Kommentar, zufällige gerätelokale Kennung, Zeitstempel</td>
+            <td>Melden und Beheben inhaltlicher Fehler („Fehler melden")</td>
+            <td>Google (Cloud Firestore)</td>
+            <td>Berechtigtes Interesse an der Richtigkeit/Verbesserung der Inhalte (Art. 6 Abs. 1 lit. f DSGVO); gerätelokale Speicherung der Kennung erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG)</td>
+          </tr>
         </tbody>
       </table>
 
@@ -172,10 +178,44 @@
         Profildaten übertragen.
       </p>
 
+      <h2>6a. Fehler an Inhalten melden (Cloud Firestore)</h2>
+      <p>
+        Du kannst uns über die Funktion <strong>„Fehler melden"</strong> auf einen inhaltlichen
+        Fehler in einem Absatz hinweisen. Diese Meldung ist <strong>anonym</strong>: Wir speichern,
+        welcher Absatz welcher Inhaltsversion gemeint ist (Modul, Abschnitt und ein technischer
+        Inhalts-Fingerabdruck), deinen <strong>optionalen Kommentar</strong>, einen Zeitstempel
+        sowie eine <strong>zufällige, gerätelokale Kennung</strong>. Diese Kennung wird einmalig auf
+        deinem Gerät erzeugt, dient ausschließlich dazu, Mehrfachmeldungen desselben Geräts zum
+        selben Fehler nicht doppelt zu zählen, und ist <strong>nicht mit deiner Person, deinem Konto
+        oder anderen Geräte-Kennungen verknüpfbar</strong>. Es findet <strong>kein Tracking</strong>
+        statt.
+      </p>
+      <p>
+        Empfänger ist <strong>Google (Cloud Firestore)</strong>; die Daten werden in einem
+        Google-Rechenzentrum gespeichert, wobei ein Zugriff aus den USA nicht ausgeschlossen ist
+        (siehe Abschnitt „Datenübermittlung in Drittländer"). Beim Senden wird technisch bedingt
+        deine IP-Adresse an Google übermittelt; sie wird von uns nicht zusammen mit der Meldung
+        gespeichert. Rechtsgrundlage ist unser <strong>berechtigtes Interesse</strong> an der
+        Richtigkeit und Verbesserung der App-Inhalte (Art. 6 Abs. 1 lit. f DSGVO); die Speicherung
+        der zufälligen Kennung auf deinem Gerät ist für diese von dir ausgelöste Funktion
+        erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Eine gesonderte Einwilligung ist hierfür nicht
+        nötig, weil du die Meldung bewusst selbst auslöst und keine Werbe- oder Analysezwecke
+        verfolgt werden. Zur Speicherdauer dieser Meldungen siehe Abschnitt 9, zu deinen Rechten bei
+        anonymen Meldungen siehe Abschnitt 10.
+      </p>
+      <p>
+        <strong>Bitte gib in das Kommentarfeld keine personenbezogenen Daten ein</strong> (z. B.
+        deinen Namen, Kontaktdaten oder Angaben, über die man dich erkennen könnte). Das
+        Kommentarfeld ist für die Beschreibung des inhaltlichen Fehlers gedacht. Trägst du dort
+        dennoch personenbezogene Daten ein, verarbeiten wir diese ausschließlich zur Bearbeitung
+        deiner Meldung und löschen sie, sobald sie hierfür nicht mehr erforderlich sind.
+      </p>
+
       <h2>7. Datenübermittlung in Drittländer (USA)</h2>
       <p>
-        Google (AdMob, Firebase), GitHub und Fastly sind US-Unternehmen bzw. verarbeiten Daten
-        auch in den <strong>USA</strong>. Eine Übermittlung in die USA erfolgt – soweit
+        Google (AdMob, Firebase Analytics/Crashlytics, Cloud Firestore), GitHub und Fastly sind
+        US-Unternehmen bzw. verarbeiten Daten auch in den <strong>USA</strong>. Eine Übermittlung in
+        die USA erfolgt – soweit
         einschlägig – auf Grundlage des <strong>EU-US Data Privacy Framework</strong> (für
         zertifizierte Empfänger) und/oder der <strong>Standardvertragsklauseln (SCC)</strong> der
         EU-Kommission gemäß Art. 46 DSGVO. Trotz dieser Garantien besteht in Drittländern
@@ -202,6 +242,7 @@
       <ul>
         <li><strong>Lokale Nutzerdaten</strong> (Lesezeichen, Fortschritt, Checklisten, Einstellungen): bis du sie in der App löschst oder die App deinstallierst.</li>
         <li><strong>Analyse-/Werbedaten</strong>: gemäß den Aufbewahrungsfristen der jeweiligen Anbieter bzw. der von uns gesetzten Mindestaufbewahrung (siehe Abschnitt 5).</li>
+        <li><strong>Fehler-Meldungen (Cloud Firestore)</strong>: Deinen optionalen Kommentar speichern wir nur, solange wir ihn zur Bearbeitung des gemeldeten Fehlers benötigen — <strong>längstens 90 Tage</strong> ab dem Zeitpunkt deiner Meldung; danach löschen wir ihn. Erkennen wir vorher, dass ein Kommentar personenbezogene Daten enthält, löschen wir diese, sobald wir den Hinweis ausgewertet haben. Die technischen Angaben zur Meldung (welcher Absatz welcher Inhaltsversion, Zähler, Status) enthalten keine personenbezogenen Daten und bleiben gespeichert, bis der Fehler behoben oder der betroffene Inhalt geändert wurde.</li>
       </ul>
 
       <h2>10. Deine Rechte</h2>
@@ -215,6 +256,18 @@
       <p>
         Zur Ausübung deiner Rechte oder bei Fragen wende dich an:
         <a href="mailto:phillipprochel@icloud.com">phillipprochel@icloud.com</a>.
+      </p>
+      <p>
+        <strong>Auskunft und Löschung bei anonymen Fehler-Meldungen.</strong> Deine Meldung ist
+        anonym; wir führen kein Konto und können eine einzelne Meldung deshalb in der Regel keiner
+        Person zuordnen (Art. 11 DSGVO). Möchtest du Auskunft über einen von dir gesendeten
+        Kommentar oder seine Löschung, kontaktiere uns unter
+        <a href="mailto:phillipprochel@icloud.com">phillipprochel@icloud.com</a> und nenne uns
+        möglichst genau, <strong>wann</strong> (ungefähres Datum) du <strong>welchen Absatz in
+        welchem Modul</strong> gemeldet hast; nur so können wir die betreffende Meldung finden.
+        Unabhängig davon löschen wir Kommentare ohnehin spätestens nach 90 Tagen. Du hast zudem das
+        Recht, der Verarbeitung zu widersprechen (Art. 21 DSGVO), und kannst dich bei einer
+        Datenschutz-Aufsichtsbehörde beschweren.
       </p>
       <p>
         Du hast zudem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren
