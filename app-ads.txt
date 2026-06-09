@@ -10,7 +10,5 @@
 # PLATZHALTER: Publisher-ID des realen AdMob-Kontos einsetzen (Format pub-XXXXXXXXXXXXXXXX).
 # Owner: aso-release-manager / admob-specialist (siehe ad-monetization-plan.md §5.2).
 #
-# Beispiel-Zeile (Werte vor Veröffentlichung durch echte AdMob-Publisher-ID ersetzen):
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-
-# google.com, pub-[ADMOB_PUBLISHER_ID], DIRECT, f08c47fec0942fa0
+# Aktive Autorisierung des realen AdMob-Kontos (pub-2672594910615904):
+google.com, pub-2672594910615904, DIRECT, f08c47fec0942fa0

@@ -68,7 +68,7 @@
       <p>Eine Verarbeitung personenbezogener Daten findet im Wesentlichen statt durch:</p>
       <ul>
         <li>eingebundene Werbung (Google AdMob),</li>
-        <li>optionale Nutzungs-Analyse und Absturzberichte (Google Firebase Analytics / Crashlytics),</li>
+        <li>optionale Nutzungs-Analyse (Google Firebase Analytics),</li>
         <li>den Abruf von Inhalts-Updates über ein Content-Netzwerk (GitHub Pages / Fastly).</li>
       </ul>
 
@@ -101,12 +101,6 @@
             <td>Verbesserung der App</td>
             <td>Google (Firebase Analytics / GA4)</td>
             <td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; § 25 Abs. 1 TDDDG)</td>
-          </tr>
-          <tr>
-            <td>Absturzberichte (Stacktrace, Geräte-/OS-Version) – ohne personenbezogene Klardaten</td>
-            <td>Stabilität, Fehlerbehebung</td>
-            <td>Google (Firebase Crashlytics)</td>
-            <td>Berechtigtes Interesse an einem stabilen, fehlerfreien App-Betrieb (Art. 6 Abs. 1 lit. f DSGVO); datenminimal, keine rohen Nutzereingaben in den Berichten</td>
           </tr>
           <tr>
             <td>IP-Adresse beim Abruf von Inhalts-Updates</td>
@@ -149,24 +143,26 @@
         Werbe-Identifikator (IDFA) wird nicht zu Tracking-Zwecken genutzt.
       </p>
 
-      <h2>5. Analyse und Absturzberichte (Google Firebase)</h2>
+      <h2>5. Nutzungs-Analyse (Google Firebase Analytics)</h2>
       <p>
         Sofern du einwilligst, nutzen wir <strong>Firebase Analytics (Google Analytics for
         Firebase)</strong> zur anonymisierten, aggregierten Auswertung der App-Nutzung. Es werden
         <strong>keine personenbezogenen Klardaten</strong> wie Namen, E-Mail-Adressen,
         Standortdaten oder rohe Suchbegriffe erhoben. Werbe-Identifikatoren für die Analyse werden
-        deaktiviert.
+        deaktiviert. Rechtsgrundlage ist deine <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a
+        DSGVO; § 25 Abs. 1 TDDDG).
       </p>
       <p>
-        Für die Stabilität setzen wir <strong>Firebase Crashlytics</strong> ein (technische
-        Absturzdaten wie Stacktrace, Geräte- und Betriebssystem-Version). Diese Verarbeitung
-        stützen wir auf unser <strong>berechtigtes Interesse</strong> an einem stabilen,
-        fehlerfreien Betrieb der App (Art. 6 Abs. 1 lit. f DSGVO). Sie erfolgt datenminimal; es
-        werden bewusst <strong>keine Nutzereingaben</strong> (z. B. Suchbegriffe) in
-        Absturzberichte aufgenommen. Ohne deine Einwilligung in die Analyse werden keine optionalen
+        Ohne deine Einwilligung in die Analyse werden keine optionalen
         Nutzungs-Ereignisse erfasst. Die Aufbewahrungsdauer der Analyse-Daten ist auf das
         Notwendige begrenzt; die Speicherdauer der Nutzungs-/Ereignisdaten in Firebase Analytics
         ist auf <strong>2 Monate</strong> eingestellt.
+      </p>
+      <p>
+        <strong>Hinweis zu Absturzberichten:</strong> Das Firebase-SDK enthält technisch die
+        Komponente <strong>Crashlytics</strong>. Diese ist in der App <strong>dauerhaft
+        deaktiviert</strong>. Es werden <strong>keine Absturz- bzw. Diagnosedaten erhoben oder an
+        Google übermittelt</strong>.
       </p>
 
       <h2>6. Inhalts-Updates über GitHub Pages / Fastly</h2>
@@ -213,7 +209,7 @@
 
       <h2>7. Datenübermittlung in Drittländer (USA)</h2>
       <p>
-        Google (AdMob, Firebase Analytics/Crashlytics, Cloud Firestore), GitHub und Fastly sind
+        Google (AdMob, Firebase Analytics, Cloud Firestore), GitHub und Fastly sind
         US-Unternehmen bzw. verarbeiten Daten auch in den <strong>USA</strong>. Eine Übermittlung in
         die USA erfolgt – soweit
         einschlägig – auf Grundlage des <strong>EU-US Data Privacy Framework</strong> (für
