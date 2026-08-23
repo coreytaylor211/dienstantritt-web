@@ -18,7 +18,8 @@ Marketing-Landingpage und die rechtlich erforderlichen Seiten der App „Diensta
 | `datenloeschung.html` | Daten & Löschung (Store-Anforderung „Account Deletion") |
 | `assets/styles.css` | Designsystem-Stylesheet (Tokens aus design-spec §3) |
 | `assets/logo.svg` | Platzhalter-Markenzeichen (Richtung A); finales Icon = technical-artist |
-| `app-ads.txt` | AdMob-Autorisierung (Publisher-ID-Platzhalter) |
+| `app-ads.txt` | AdMob-Autorisierung mit produktiver Publisher-ID |
+| `sitemap.xml` | Sitemap für die fünf öffentlichen HTML-Seiten |
 | `.well-known/apple-app-site-association` | iOS Universal Links (Template, optional) |
 | `.well-known/assetlinks.json` | Android App Links (Template, optional) |
 | `.nojekyll` | erzwingt Auslieferung des `.well-known`-Ordners durch GitHub Pages |
@@ -27,7 +28,7 @@ Marketing-Landingpage und die rechtlich erforderlichen Seiten der App „Diensta
 ## Lokal ansehen
 
 ```bash
-cd web/landing
+cd dienstantritt-web
 python3 -m http.server 8080
 # http://localhost:8080 im Browser öffnen
 ```
@@ -37,13 +38,13 @@ python3 -m http.server 8080
 Eigenes **öffentliches** Repo `dienstantritt-web` mit GitHub Pages (passend zur Split-Architektur
 ADR-22: Code-Repo bleibt privat). Details und Deploy-Schritte: `.appagent/artifacts/landing-page.md`.
 
-## Vor Veröffentlichung zu füllen
+## Veröffentlichungsstand
 
 - Pflichtseiten (Impressum/Datenschutz/Support/Datenlöschung): **Betreiberdaten eingesetzt,
   Platzhalter entfernt** (Stand 2026-06-01, legal-advisor). B-1 erledigt.
-- Store-Badges in `index.html`: echte Store-Links nach Freigabe.
-- `app-ads.txt`: echte AdMob-Publisher-ID.
+- Der iOS-Store-Badge verlinkt die veröffentlichte App; Google Play bleibt bis zur Veröffentlichung als „bald" markiert.
+- `app-ads.txt` enthält die produktive AdMob-Publisher-ID.
 - `.well-known/*`: App-IDs / Zertifikats-Fingerprints (nur falls App-Links genutzt).
-- Kanonische Domain in `<link rel="canonical">`, OG-`og:image`, `robots.txt`-Sitemap.
+- Canonical-, Open-Graph- und Sitemap-URLs zeigen auf die aktuelle GitHub-Pages-Domain.
 
 **Rechtstexte sind final von legal-advisor freizugeben.**
