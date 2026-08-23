@@ -1,14 +1,1 @@
-# app-ads.txt – Dienstantritt
-# Zweck: autorisiert AdMob als Verkäufer des Werbeinventars dieser App
-# (IAB app-ads.txt-Standard, gegen Spoofing von Ad-Inventar).
-#
-# Diese Datei MUSS unter der Developer-Website-URL erreichbar sein, die im
-# AdMob-/Play-/App-Store-Entwicklerprofil hinterlegt ist (Root-Pfad: /app-ads.txt).
-# Wenn diese Landingpage unter einer eigenen Domain läuft, ist genau diese Domain
-# als "Entwickler-Website" im jeweiligen Store-/AdMob-Konto einzutragen.
-#
-# PLATZHALTER: Publisher-ID des realen AdMob-Kontos einsetzen (Format pub-XXXXXXXXXXXXXXXX).
-# Owner: aso-release-manager / admob-specialist (siehe ad-monetization-plan.md §5.2).
-#
-# Aktive Autorisierung des realen AdMob-Kontos (pub-2672594910615904):
 google.com, pub-2672594910615904, DIRECT, f08c47fec0942fa0
