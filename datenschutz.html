@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutzerklärung – Dienstantritt</title>
-  <meta name="description" content="Datenschutzerklärung der App Dienstantritt: Verarbeitung, Drittanbieter (AdMob, Firebase, GitHub-CDN), Drittland-Transfer, Consent und Minderjährigenschutz.">
+  <meta name="description" content="Datenschutzerklärung der App Dienstantritt: lokale Daten, optionale Firebase-Analyse, Inhalts-Updates, Fehlermeldungen und Hinweise zu älteren App-Versionen.">
   <meta name="theme-color" content="#1F3A5F">
   <meta name="robots" content="index,follow">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
@@ -39,7 +39,7 @@
   <main id="main" class="legal-page">
     <div class="container">
       <h1>Datenschutzerklärung</h1>
-      <p class="meta">Stand: 22. August 2026 · Gilt für die mobile App „Dienstantritt" (iOS &amp; Android) sowie für diese Website.</p>
+      <p class="meta">Stand: 23. August 2026 · Gilt für die mobile App „Dienstantritt" (iOS &amp; Android) sowie für diese Website.</p>
 
       <h2>1. Verantwortliche Stelle</h2>
       <p>Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO, Art. 4 Nr. 7) ist:</p>
@@ -68,9 +68,10 @@
       </p>
       <p>Eine Verarbeitung personenbezogener Daten findet im Wesentlichen statt durch:</p>
       <ul>
-        <li>eingebundene Werbung (Google AdMob),</li>
         <li>optionale Nutzungs-Analyse (Google Firebase Analytics),</li>
-        <li>den Abruf von Inhalts-Updates über ein Content-Netzwerk (GitHub Pages / Fastly).</li>
+        <li>freiwillig gesendete Inhalts-Fehlermeldungen (Google Cloud Firestore),</li>
+        <li>den Abruf von Inhalts-Updates über ein Content-Netzwerk (GitHub Pages / Fastly),</li>
+        <li>bei älteren App-Versionen bis einschließlich Build 13 durch nicht-personalisierte Werbung (Google AdMob) und Google UMP.</li>
       </ul>
 
       <h2>3. Verarbeitete Datenarten, Zwecke und Rechtsgrundlagen</h2>
@@ -86,15 +87,15 @@
             <td>Keine Übermittlung; Verarbeitung ausschließlich auf dem Endgerät</td>
           </tr>
           <tr>
-            <td>Werbe-/Geräte-Signale, IP-Adresse, Werbe-bezogene Identifikatoren</td>
-            <td>Auslieferung <strong>nicht-personalisierter</strong> Werbung</td>
-            <td>Google Ireland Ltd. / Google LLC (AdMob)</td>
+            <td>Nur ältere App-Versionen bis Build 13: Werbe-/Geräte-Signale, IP-Adresse, werbebezogene Identifikatoren</td>
+            <td>Auslieferung <strong>nicht-personalisierter</strong> Werbung; ab Build 14 keine Anzeigenanfragen</td>
+            <td>Google Ireland Ltd. / Google LLC (AdMob; nur ältere App-Versionen)</td>
             <td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; § 25 Abs. 1 TDDDG)</td>
           </tr>
           <tr>
-            <td>Consent-Status (Google UMP)</td>
-            <td>Verwaltung und Nachweis deiner Einwilligung</td>
-            <td>Google (UMP)</td>
+            <td>Nur ältere App-Versionen bis Build 13: Consent-Status (Google UMP)</td>
+            <td>Verwaltung der Werbe-Einwilligung; ab Build 14 wird UMP nicht verwendet</td>
+            <td>Google (UMP; nur ältere App-Versionen)</td>
             <td>Rechtliche Verpflichtung / berechtigtes Interesse an der Consent-Dokumentation (Art. 6 Abs. 1 lit. c/f DSGVO)</td>
           </tr>
           <tr>
@@ -118,30 +119,19 @@
         </tbody>
       </table>
 
-      <h2>4. Werbung (Google AdMob) und Einwilligung (UMP)</h2>
+      <h2>4. Werbung und ältere App-Versionen</h2>
       <p>
-        Die App finanziert sich über Werbung des Dienstes <strong>Google AdMob</strong>. Es werden
-        <strong>ausschließlich nicht-personalisierte Anzeigen</strong> ausgeliefert; es findet
-        <strong>kein geräteübergreifendes Tracking</strong> zu Werbezwecken statt. Auch
-        nicht-personalisierte Werbung kann jedoch technische Daten (z. B. IP-Adresse,
-        Geräteinformationen) verarbeiten, um Anzeigen auszuliefern, Betrug zu verhindern und die
-        Häufigkeit zu begrenzen.
+        <strong>Ab Build 14 enthält Dienstantritt keine Fremdwerbung.</strong> Google AdMob und
+        Google UMP sind in diesen App-Versionen nicht enthalten; es werden keine Anzeigen geladen,
+        keine Anzeigenanfragen gestellt und kein Werbe-Einwilligungsdialog angezeigt. Ein
+        Werbe-Identifikator (IDFA) wird nicht zu Tracking-Zwecken verwendet.
       </p>
       <p>
-        Es werden <strong>grundsätzlich und unabhängig vom Ergebnis des Einwilligungsdialogs
-        ausschließlich nicht-personalisierte Anzeigen</strong> ausgespielt; eine personalisierte,
-        profilbasierte Werbung findet zu keinem Zeitpunkt statt. Vor der ersten Werbeauslieferung
-        wird über die <strong>Google User Messaging Platform (UMP)</strong> ein
-        Transparenz-/Einwilligungsdialog angezeigt, der je nach Region die datenschutzrechtliche
-        Einwilligung bzw. Information abfragt. Deine Auswahl kannst du jederzeit in der App unter
-        „Datenschutz-/Werbeeinstellungen" ändern oder widerrufen. Lehnst du ab, bleibt die App
-        vollständig nutzbar; es werden dann – je nach Region und Auswahl – nur nicht-personalisierte
-        oder gar keine Anzeigen ausgespielt.
-      </p>
-      <p>
-        Hinweis zu Apple iOS: Da kein nutzerübergreifendes Tracking stattfindet, wird auf iOS
-        <strong>kein „App-Tracking-Transparency"(ATT)-Dialog</strong> angezeigt; ein
-        Werbe-Identifikator (IDFA) wird nicht zu Tracking-Zwecken genutzt.
+        <strong>Ältere App-Versionen bis einschließlich Build 13</strong> können weiterhin
+        nicht-personalisierte AdMob-Werbung und den Google-UMP-Dialog enthalten. Dabei können
+        technische Daten wie IP-Adresse und Geräteinformationen verarbeitet werden. Die damalige
+        Auswahl lässt sich in diesen älteren Versionen unter „Datenschutz-/Werbeeinstellungen"
+        ändern. Ein Update auf Build 14 oder neuer entfernt diesen Werbepfad vollständig.
       </p>
 
       <h2>5. Nutzungs-Analyse (Google Firebase Analytics)</h2>
@@ -157,7 +147,8 @@
         Ohne deine Einwilligung in die Analyse werden keine optionalen
         Nutzungs-Ereignisse erfasst. Die Aufbewahrungsdauer der Analyse-Daten ist auf das
         Notwendige begrenzt; die Speicherdauer der Nutzungs-/Ereignisdaten in Firebase Analytics
-        ist auf <strong>2 Monate</strong> eingestellt.
+        ist auf <strong>2 Monate</strong> eingestellt. Die Einwilligung kannst du unter
+        „Mehr → Optionale Nutzungsanalyse" jederzeit erteilen oder für die Zukunft widerrufen.
       </p>
       <p>
         <strong>Hinweis zu Absturzberichten:</strong> Das Firebase-SDK enthält technisch die
@@ -210,7 +201,8 @@
 
       <h2>7. Datenübermittlung in Drittländer (USA)</h2>
       <p>
-        Google (AdMob, Firebase Analytics, Cloud Firestore), GitHub und Fastly sind
+        Google (Firebase Analytics und Cloud Firestore; bei älteren App-Versionen bis Build 13
+        zusätzlich AdMob und UMP), GitHub und Fastly sind
         US-Unternehmen bzw. verarbeiten Daten auch in den <strong>USA</strong>. Eine Übermittlung in
         die USA erfolgt – soweit
         einschlägig – auf Grundlage des <strong>EU-US Data Privacy Framework</strong> (für
@@ -224,13 +216,13 @@
         Die Alterskennzeichnung wird vom jeweiligen Store anhand des aktuellen Store-Fragebogens
         sowie der Plattform und Region festgelegt; maßgeblich ist die aktuelle Produktseite.
         Unabhängig von der dort angezeigten Altersstufe werden zum Schutz jüngerer Nutzerinnen und
-        Nutzer:
+        Nutzer. Ab Build 14 gilt:
       </p>
       <ul>
-        <li><strong>keine personalisierte Werbung</strong> ausgespielt (keine profilbasierte Werbung im Sinne von Art. 28 DSA),</li>
-        <li>die zulässigen Werbeinhalte auf eine jugendgeeignete Stufe begrenzt,</li>
+        <li><strong>keine Fremdwerbung</strong> und keine Anzeigenanfragen,</li>
         <li>keine altersbasierten Profile gebildet.</li>
       </ul>
+      <p>In älteren Versionen bis Build 13 wurde keine personalisierte Werbung ausgespielt.</p>
       <p>
         Die App ist <strong>kein</strong> Kinderprodukt im Sinne der „Designed for Families"-/
         Kinder-Programme der Stores.
@@ -239,7 +231,8 @@
       <h2>9. Speicherdauer</h2>
       <ul>
         <li><strong>Lokale Nutzerdaten</strong> (Lesezeichen, Fortschritt, Checklisten, Einstellungen): bis du sie in der App löschst oder die App deinstallierst.</li>
-        <li><strong>Analyse-/Werbedaten</strong>: gemäß den Aufbewahrungsfristen der jeweiligen Anbieter bzw. der von uns gesetzten Mindestaufbewahrung (siehe Abschnitt 5).</li>
+        <li><strong>Analysedaten</strong>: Firebase-Analytics-Ereignisdaten werden höchstens 2 Monate gespeichert (siehe Abschnitt 5).</li>
+        <li><strong>Werbedaten älterer Versionen bis Build 13</strong>: gemäß den Aufbewahrungsfristen von Google AdMob/UMP; ab Build 14 entstehen keine neuen Werbedaten.</li>
         <li><strong>Fehler-Meldungen (Cloud Firestore)</strong>: Deinen optionalen Kommentar speichern wir nur, solange wir ihn zur Bearbeitung des gemeldeten Fehlers benötigen — <strong>längstens 90 Tage</strong> ab dem Zeitpunkt deiner Meldung; danach löschen wir ihn. Erkennen wir vorher, dass ein Kommentar personenbezogene Daten enthält, löschen wir diese, sobald wir den Hinweis ausgewertet haben. Die technischen Angaben zur Meldung (welcher Absatz welcher Inhaltsversion, Zähler, Status) enthalten keine personenbezogenen Daten und bleiben gespeichert, bis der Fehler behoben oder der betroffene Inhalt geändert wurde.</li>
       </ul>
 
@@ -248,7 +241,7 @@
       <ul>
         <li>Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18),</li>
         <li>Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21),</li>
-        <li><strong>Widerruf erteilter Einwilligungen</strong> mit Wirkung für die Zukunft (Art. 7 Abs. 3) – jederzeit über die Datenschutz-/Werbeeinstellungen in der App,</li>
+        <li><strong>Widerruf erteilter Einwilligungen</strong> mit Wirkung für die Zukunft (Art. 7 Abs. 3) – für die optionale Nutzungsanalyse unter „Mehr → Optionale Nutzungsanalyse"; in älteren App-Versionen bis Build 13 für Werbung unter „Datenschutz-/Werbeeinstellungen",</li>
         <li>Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77).</li>
       </ul>
       <p>
