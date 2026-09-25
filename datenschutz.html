@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutzerklärung – Dienstantritt</title>
-  <meta name="description" content="Datenschutzerklärung der App Dienstantritt: lokale Daten, optionale Firebase-Analyse, Inhalts-Updates, Fehlermeldungen und Hinweise zu älteren App-Versionen.">
+  <meta name="description" content="Datenschutzerklärung der App Dienstantritt: lokale Daten, nicht-personalisierte Werbung (Google AdMob), optionale Firebase-Analyse, Inhalts-Updates und Fehlermeldungen.">
   <meta name="theme-color" content="#1F3A5F">
   <meta name="robots" content="index,follow">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
@@ -39,7 +39,7 @@
   <main id="main" class="legal-page">
     <div class="container">
       <h1>Datenschutzerklärung</h1>
-      <p class="meta">Stand: 23. August 2026 · Gilt für die mobile App „Dienstantritt" (iOS &amp; Android) sowie für diese Website.</p>
+      <p class="meta">Stand: 25. September 2026 · Gilt für die mobile App „Dienstantritt" (iOS &amp; Android) sowie für diese Website.</p>
 
       <h2>1. Verantwortliche Stelle</h2>
       <p>Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO, Art. 4 Nr. 7) ist:</p>
@@ -70,8 +70,10 @@
       <ul>
         <li>optionale Nutzungs-Analyse (Google Firebase Analytics),</li>
         <li>freiwillig gesendete Inhalts-Fehlermeldungen (Google Cloud Firestore),</li>
+        <li>Firebase App Check als Missbrauchsschutz beim Senden von Fehlermeldungen (App Attest von Apple auf iOS, Play Integrity von Google auf Android),</li>
         <li>den Abruf von Inhalts-Updates über ein Content-Netzwerk (GitHub Pages / Fastly),</li>
-        <li>bei älteren App-Versionen bis einschließlich Build 13 durch nicht-personalisierte Werbung (Google AdMob) und Google UMP.</li>
+        <li>den Bezug der App über die App-Stores sowie die Kaufabwicklung des optionalen Einmalkaufs „Werbung entfernen" (Apple App Store / Google Play),</li>
+        <li>nicht-personalisierte Werbung (Google AdMob) mit vorheriger Einwilligung über Google UMP; Build 14 war werbefrei, du kannst deine Einwilligung jederzeit ändern.</li>
       </ul>
 
       <h2>3. Verarbeitete Datenarten, Zwecke und Rechtsgrundlagen</h2>
@@ -87,15 +89,15 @@
             <td>Keine Übermittlung; Verarbeitung ausschließlich auf dem Endgerät</td>
           </tr>
           <tr>
-            <td>Nur ältere App-Versionen bis Build 13: Werbe-/Geräte-Signale, IP-Adresse, werbebezogene Identifikatoren</td>
-            <td>Auslieferung <strong>nicht-personalisierter</strong> Werbung; ab Build 14 keine Anzeigenanfragen</td>
-            <td>Google Ireland Ltd. / Google LLC (AdMob; nur ältere App-Versionen)</td>
+            <td>Werbe-/Geräte-Signale, IP-Adresse (<strong>keine</strong> personalisierten Werbe-Kennungen; kein IDFA auf iOS, keine Werbe-ID/AD_ID auf Android)</td>
+            <td>Auslieferung <strong>nicht-personalisierter</strong> Werbung (Banner, Interstitials inkl. freiwilligem „Unterstützen"-Interstitial)</td>
+            <td>Google Ireland Ltd. / Google LLC (AdMob)</td>
             <td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; § 25 Abs. 1 TDDDG)</td>
           </tr>
           <tr>
-            <td>Nur ältere App-Versionen bis Build 13: Consent-Status (Google UMP)</td>
-            <td>Verwaltung der Werbe-Einwilligung; ab Build 14 wird UMP nicht verwendet</td>
-            <td>Google (UMP; nur ältere App-Versionen)</td>
+            <td>Consent-Status (Google UMP-Formular)</td>
+            <td>Einholung und Verwaltung deiner Werbe-Einwilligung im EWR vor der ersten Anzeige</td>
+            <td>Google (UMP)</td>
             <td>Rechtliche Verpflichtung / berechtigtes Interesse an der Consent-Dokumentation (Art. 6 Abs. 1 lit. c/f DSGVO)</td>
           </tr>
           <tr>
@@ -116,22 +118,55 @@
             <td>Google (Cloud Firestore)</td>
             <td>Berechtigtes Interesse an der Richtigkeit/Verbesserung der Inhalte (Art. 6 Abs. 1 lit. f DSGVO); gerätelokale Speicherung der Kennung erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG)</td>
           </tr>
+          <tr>
+            <td>App-/Geräte-Integritätssignal (App-Check-Token) beim Senden einer Fehler-Meldung</td>
+            <td>Missbrauchsschutz: Erkennung nicht-authentischer App-Instanzen (Bot-/Skript-Zugriffe auf Cloud Firestore)</td>
+            <td>Apple (App Attest, iOS) bzw. Google (Play Integrity, Android); Firebase App Check (Google) als vermittelnder Dienst</td>
+            <td>Berechtigtes Interesse an der Missbrauchsabwehr (Art. 6 Abs. 1 lit. f DSGVO)</td>
+          </tr>
+          <tr>
+            <td>Optionale lokale Erinnerungen (Benachrichtigungen) und Anzeige auf einem Home-Bildschirm-Widget (z. B. Countdown)</td>
+            <td>App-Funktion</td>
+            <td>Nur lokal auf dem Gerät – keine Übertragung</td>
+            <td>Keine Übermittlung; für die Benachrichtigungs-Berechtigung gilt zusätzlich die Systemeinwilligung deines Betriebssystems</td>
+          </tr>
+          <tr>
+            <td>Kaufbestätigung beim optionalen Einmalkauf „Werbung entfernen" (z. B. Transaktions-/Kaufbeleg)</td>
+            <td>Kaufabwicklung und Freischaltung der werbefreien Nutzung</td>
+            <td>Apple (App Store / StoreKit) bzw. Google (Google Play Billing) als jeweils eigenständig Verantwortliche; an uns wird nur ein lokales Freischalt-Kennzeichen auf deinem Gerät gespeichert</td>
+            <td>Vertragserfüllung durch den Store (Art. 6 Abs. 1 lit. b DSGVO); wir selbst verarbeiten keine Zahlungs- oder Kontodaten</td>
+          </tr>
         </tbody>
       </table>
 
-      <h2>4. Werbung und ältere App-Versionen</h2>
+      <h2>4. Werbung (Google AdMob)</h2>
       <p>
-        <strong>Ab Build 14 enthält Dienstantritt keine Fremdwerbung.</strong> Google AdMob und
-        Google UMP sind in diesen App-Versionen nicht enthalten; es werden keine Anzeigen geladen,
-        keine Anzeigenanfragen gestellt und kein Werbe-Einwilligungsdialog angezeigt. Ein
-        Werbe-Identifikator (IDFA) wird nicht zu Tracking-Zwecken verwendet.
+        Dienstantritt enthält Werbung von <strong>Google AdMob</strong>: Banner-Anzeigen,
+        Interstitial-Anzeigen mit Frequency-Cap sowie ein freiwilliges „Unterstützen"-Interstitial,
+        das du in den Einstellungen bewusst selbst auslöst. Es werden ausschließlich
+        <strong>nicht-personalisierte Anzeigen</strong> ausgeliefert (NPA, „non-personalized ads");
+        ein Profiling anhand deines Nutzungsverhaltens findet nicht statt. Technisch ist
+        <code>tagForUnderAgeOfConsent</code> (TFUA) aktiviert.
       </p>
       <p>
-        <strong>Ältere App-Versionen bis einschließlich Build 13</strong> können weiterhin
-        nicht-personalisierte AdMob-Werbung und den Google-UMP-Dialog enthalten. Dabei können
-        technische Daten wie IP-Adresse und Geräteinformationen verarbeitet werden. Die damalige
-        Auswahl lässt sich in diesen älteren Versionen unter „Datenschutz-/Werbeeinstellungen"
-        ändern. Ein Update auf Build 14 oder neuer entfernt diesen Werbepfad vollständig.
+        Vor der ersten Anzeige holt <strong>Google UMP</strong> (User Messaging Platform) im EWR
+        deine Einwilligung ein; ohne Einwilligung werden keine Anzeigen angefragt. Du kannst deine
+        Auswahl jederzeit unter „Mehr → Einstellungen → <strong>Datenschutz- &amp;
+        Werbeeinstellungen</strong>" ändern – das öffnet erneut das UMP-Einwilligungsformular.
+      </p>
+      <p>
+        Auf <strong>iOS</strong> wird kein App-Tracking-Transparency-Dialog (ATT) angezeigt und kein
+        Werbe-Identifikator (IDFA) zu Tracking-Zwecken verwendet. Auf <strong>Android</strong> wird
+        keine Werbe-ID (Advertising ID / <code>AD_ID</code>) abgefragt; die entsprechende
+        System-Berechtigung ist nicht in der App enthalten.
+      </p>
+      <p>
+        <strong>Build 14 (Version 1.2.0) war werbefrei</strong> und enthielt kein AdMob/UMP. Ältere
+        Versionen bis einschließlich Build 13 enthielten bereits nicht-personalisierte
+        AdMob-Werbung mit UMP-Einwilligung. Mit dem optionalen Einmalkauf <strong>„Werbung
+        entfernen"</strong> (siehe Abschnitt 6c) wird das Werbe-SDK vollständig deaktiviert: Es
+        werden dann keine Banner oder Interstitials mehr geladen und es findet kein Zugriff mehr
+        über AdMob statt.
       </p>
 
       <h2>5. Nutzungs-Analyse (Google Firebase Analytics)</h2>
@@ -199,10 +234,56 @@
         deiner Meldung und löschen sie, sobald sie hierfür nicht mehr erforderlich sind.
       </p>
 
+      <h2>6b. Missbrauchsschutz (Firebase App Check)</h2>
+      <p>
+        Beim Senden einer Fehler-Meldung und beim sonstigen Zugriff auf <strong>Cloud
+        Firestore</strong> setzen wir <strong>Firebase App Check</strong> ein. App Check prüft
+        technisch, ob die Anfrage tatsächlich von einer echten, unveränderten Installation der App
+        „Dienstantritt" stammt, und blockiert automatisierte Bot- oder Skript-Zugriffe. Dazu wird ein
+        kurzlebiges <strong>Attestierungs-Token</strong> erzeugt, das ein Geräte-/App-Integritätssignal
+        enthält – auf iOS über <strong>Apples App Attest</strong>, auf Android über <strong>Googles
+        Play Integrity API</strong>. Es werden dabei keine Inhalte, Klarnamen oder Kontodaten
+        übermittelt, nur ein technisches Prüfsignal.
+      </p>
+      <p>
+        Empfänger sind <strong>Apple</strong> (App Attest, nur iOS) bzw. <strong>Google</strong> (Play
+        Integrity, nur Android) sowie <strong>Google (Firebase App Check)</strong> als vermittelnder
+        Dienst. Rechtsgrundlage ist unser <strong>berechtigtes Interesse</strong> an der Abwehr von
+        Missbrauch und automatisierten Angriffen auf unsere Backend-Dienste (Art. 6 Abs. 1 lit. f
+        DSGVO). App Check ist <strong>kein Tracking</strong> und dient nicht der Wiedererkennung
+        einzelner Personen.
+      </p>
+
+      <h2>6c. Bezug über App-Stores und Einmalkauf „Werbung entfernen"</h2>
+      <p>
+        Die App wird über den <strong>Apple App Store</strong> (Apple Distribution International /
+        Apple Inc.) und den <strong>Google Play Store</strong> (Google Ireland Limited) vertrieben.
+        Download, Installation und Bezahlvorgänge unterliegen zusätzlich den <strong>Nutzungs- und
+        Datenschutzbedingungen des jeweiligen Stores</strong>, auf die wir keinen Einfluss haben.
+      </p>
+      <p>
+        Der optionale Einmalkauf <strong>„Werbung entfernen"</strong> wird vollständig über die
+        Kaufabwicklung des jeweiligen Stores abgewickelt – <strong>Apple StoreKit</strong> auf iOS
+        bzw. <strong>Google Play Billing</strong> auf Android. Zahlungs-, Rechnungs- und Kontodaten
+        verarbeiten ausschließlich Apple bzw. Google als jeweils eigenständig Verantwortliche; wir
+        erhalten und speichern <strong>keine</strong> dieser Daten. Auf deinem Gerät speichern wir
+        lediglich ein <strong>lokales Freischalt-Kennzeichen</strong> („Werbung entfernt: ja/nein");
+        dieses Kennzeichen wird nicht an uns übertragen. Sobald es gesetzt ist, deaktiviert die App
+        das Werbe-SDK (Google AdMob/UMP) <strong>vollständig</strong> – es werden dann keine Banner
+        oder Interstitials mehr geladen und keine Daten mehr gemäß Abschnitt 4 verarbeitet.
+      </p>
+      <p>
+        Zusätzlich kann dich die App über die <strong>native Bewertungsfunktion</strong> des
+        jeweiligen Stores um eine Bewertung bitten (Google Play In-App-Review bzw. Apples
+        <em>SKStoreReviewController</em>). Diese Funktion läuft vollständig store-seitig; wir erhalten
+        dabei <strong>keine zusätzlichen personenbezogenen Daten</strong>, und ob bzw. wie du bewertet
+        hast, ist für uns nicht einsehbar.
+      </p>
+
       <h2>7. Datenübermittlung in Drittländer (USA)</h2>
       <p>
-        Google (Firebase Analytics und Cloud Firestore; bei älteren App-Versionen bis Build 13
-        zusätzlich AdMob und UMP), GitHub und Fastly sind
+        Google (Firebase Analytics, Cloud Firestore, Firebase App Check sowie AdMob und UMP),
+        <strong>Apple</strong> (App Attest; App Store/StoreKit-Kaufabwicklung), GitHub und Fastly sind
         US-Unternehmen bzw. verarbeiten Daten auch in den <strong>USA</strong>. Eine Übermittlung in
         die USA erfolgt – soweit
         einschlägig – auf Grundlage des <strong>EU-US Data Privacy Framework</strong> (für
@@ -215,14 +296,19 @@
       <p>
         Die Alterskennzeichnung wird vom jeweiligen Store anhand des aktuellen Store-Fragebogens
         sowie der Plattform und Region festgelegt; maßgeblich ist die aktuelle Produktseite.
-        Unabhängig von der dort angezeigten Altersstufe werden zum Schutz jüngerer Nutzerinnen und
-        Nutzer. Ab Build 14 gilt:
+        Unabhängig von der dort angezeigten Altersstufe gilt zum Schutz jüngerer Nutzerinnen und
+        Nutzer:
       </p>
       <ul>
-        <li><strong>keine Fremdwerbung</strong> und keine Anzeigenanfragen,</li>
-        <li>keine altersbasierten Profile gebildet.</li>
+        <li>ausschließlich <strong>nicht-personalisierte Werbung</strong> (TFUA aktiviert, kein
+        Profiling),</li>
+        <li>keine altersbasierten Profile werden gebildet.</li>
       </ul>
-      <p>In älteren Versionen bis Build 13 wurde keine personalisierte Werbung ausgespielt.</p>
+      <p>
+        Build 14 (Version 1.2.0) enthielt keine Werbung. Alle anderen Versionen – die aktuelle wie
+        auch ältere Versionen bis einschließlich Build 13 – verwendeten ausschließlich
+        nicht-personalisierte AdMob-Werbung, nie personalisierte Werbung.
+      </p>
       <p>
         Die App ist <strong>kein</strong> Kinderprodukt im Sinne der „Designed for Families"-/
         Kinder-Programme der Stores.
@@ -232,7 +318,7 @@
       <ul>
         <li><strong>Lokale Nutzerdaten</strong> (Lesezeichen, Fortschritt, Checklisten, Einstellungen): bis du sie in der App löschst oder die App deinstallierst.</li>
         <li><strong>Analysedaten</strong>: Firebase-Analytics-Ereignisdaten werden höchstens 2 Monate gespeichert (siehe Abschnitt 5).</li>
-        <li><strong>Werbedaten älterer Versionen bis Build 13</strong>: gemäß den Aufbewahrungsfristen von Google AdMob/UMP; ab Build 14 entstehen keine neuen Werbedaten.</li>
+        <li><strong>Werbedaten (Google AdMob/UMP)</strong>: gemäß den Aufbewahrungsfristen des jeweiligen Anbieters. In Build 14 (werbefrei) entstanden keine Werbedaten; nach dem Kauf „Werbung entfernen" (Abschnitt 6c) entstehen ebenfalls keine neuen Werbedaten mehr.</li>
         <li><strong>Fehler-Meldungen (Cloud Firestore)</strong>: Deinen optionalen Kommentar speichern wir nur, solange wir ihn zur Bearbeitung des gemeldeten Fehlers benötigen — <strong>längstens 90 Tage</strong> ab dem Zeitpunkt deiner Meldung; danach löschen wir ihn. Erkennen wir vorher, dass ein Kommentar personenbezogene Daten enthält, löschen wir diese, sobald wir den Hinweis ausgewertet haben. Die technischen Angaben zur Meldung (welcher Absatz welcher Inhaltsversion, Zähler, Status) enthalten keine personenbezogenen Daten und bleiben gespeichert, bis der Fehler behoben oder der betroffene Inhalt geändert wurde.</li>
       </ul>
 
@@ -241,7 +327,7 @@
       <ul>
         <li>Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18),</li>
         <li>Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21),</li>
-        <li><strong>Widerruf erteilter Einwilligungen</strong> mit Wirkung für die Zukunft (Art. 7 Abs. 3) – für die optionale Nutzungsanalyse unter „Mehr → Optionale Nutzungsanalyse"; in älteren App-Versionen bis Build 13 für Werbung unter „Datenschutz-/Werbeeinstellungen",</li>
+        <li><strong>Widerruf erteilter Einwilligungen</strong> mit Wirkung für die Zukunft (Art. 7 Abs. 3) – für die optionale Nutzungsanalyse unter „Mehr → Optionale Nutzungsanalyse"; für deine Werbe-Einwilligung unter „Mehr → Einstellungen → Datenschutz- &amp; Werbeeinstellungen" (öffnet erneut das UMP-Formular),</li>
         <li>Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77).</li>
       </ul>
       <p>
